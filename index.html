@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat Box</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="chat-panel">
+    <div class="chat-header">
+      <div class="chat-title">
+        <i class="fas fa-comment-dots"></i>
+        <span>Chat</span>
+      </div>
+      <button class="minimize-btn" id="minimizeBtn">−</button>
+    </div>
+    <div class="chat-body" id="chatBody"></div>
+    <div class="chat-footer">
+      <input type="text" id="messageInput" placeholder="Type Message ..." />
+      <button id="sendBtn" title="Send">
+        <i class="fab fa-telegram-plane"></i>
+      </button>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
